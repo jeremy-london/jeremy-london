@@ -2,7 +2,7 @@
 
 I'm an engineering leader and builder based in Denver, Colorado.
 
-I currently lead AI and threat analytics engineering at Keeper Security, where my work spans AI platforms, security, distributed systems, and bringing new technical products into production.
+Previously, I led AI and threat analytics engineering at Keeper Security, working across AI platforms, security, distributed systems, and bringing new technical products into production.
 
 Across startups, aerospace, security, and government operations, I've spent my career building teams and systems in environments where reliability matters.
 
