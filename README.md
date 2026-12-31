@@ -1,65 +1,24 @@
-## 👋 Hi, I'm Jeremy London
+<a href="https://jeremylondon.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/profile-night.jpg">
+    <img src="images/profile-day.jpg" width="100%" alt="Jeremy London in Denver, Colorado. Pixel gondolas carry a camera and a guitar up a snowy mountain.">
+  </picture>
+</a>
 
-I'm an engineering leader and builder based in Denver, Colorado.
+I’m Jeremy. I lead teams building AI and security tools, and I still write code. I’m usually curious about the awkward cases. What happens when a model is confidently wrong? Who gave the agent permission to do that? Can the person on call figure out what happened?
 
-Previously, I led AI and threat analytics engineering at Keeper Security, working across AI platforms, security, distributed systems, and bringing new technical products into production.
+I led a 15-person AI and threat analytics team at Keeper Security. Before that, I helped take Vody from a prototype to production. I’ve also worked on factory software at Lockheed Martin and military communications in the U.S. Army and at the White House.
 
-Across startups, aerospace, security, and government operations, I've spent my career building teams and systems in environments where reliability matters.
+## Try something I built
 
-I still like writing code, running infrastructure, and building things outside of work.
+I put [50 experiments in my model lab](https://jeremylondon.com/lab/). They run in your browser. Here are three I’d start with.
 
----
+| Experiment | Try this |
+| --- | --- |
+| [Morning Rush](https://jeremylondon.com/lab/classification/) | Train a model on snowboard rental bookings. Does adding last night’s snowfall change who you’d call in for the morning shift? |
+| [Odd Signals](https://jeremylondon.com/lab/signals/) | Compare two unusual minutes at a photo archive. One moved a lot of files. The other moved a lot of data. |
+| [Six Strings](https://jeremylondon.com/lab/guitar/) | Pluck a string, watch it vibrate, then build a loop around the note. |
 
-### What I Work On
+I live in Denver. I snowboard, carry a Ricoh GR III and have opinions about guitar pedals. I built a little [village](https://jeremylondon.com/#village) for the rest of my interests. If the wine shop’s closed, the band’s probably playing.
 
-My work tends to sit between engineering leadership and hands-on platform development:
-
-- Building and growing engineering teams
-- AI and LLM platform infrastructure
-- API and model gateways
-- MCP and agent access controls
-- Distributed systems and model serving
-- Engineering quality, release health, and reliability
-- Privacy-preserving and local AI inference
-- Security and threat detection systems
-
-I'm especially interested in the engineering problems that show up once AI moves past a prototype and becomes part of a real product.
-
----
-
-### Engineering
-
-```yaml
-languages:
-  - Python
-  - Rust
-  - TypeScript
-  - Go
-  - Java
-  - SQL
-
-platforms:
-  - AWS
-  - Azure
-  - GCP
-  - Docker
-  - Kubernetes
-  - Terraform
-
-ai:
-  - LLM gateways
-  - model serving
-  - evaluation and regression testing
-  - MCP
-  - agent systems
-  - local inference
-  - MLOps
-
-systems:
-  - PostgreSQL
-  - Redis / Valkey
-  - Kafka
-  - OpenTelemetry
-  - Prometheus
-  - GitHub Actions
-  - GitLab CI/CD
+[Writing](https://jeremylondon.com/blog/) - [How I built the site](https://jeremylondon.com/stack/) - [Work history](https://jeremylondon.com/about/) - [Get in touch](https://jeremylondon.com/contact/)
